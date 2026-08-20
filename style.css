@@ -1,0 +1,252 @@
+body {
+    background-color: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+p {
+    font-size: 20px;
+}
+header {
+    padding: 30px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+header {
+    background-color: #1f2937;
+    padding: 20px;
+    border-bottom: 2px solid #374151;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 35px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #38bdf8;
+    color: #111827;
+}
+.hero {
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.hero button {
+    background-color: #38bdf8;
+    color: #111827;
+    border: none;
+    padding: 14px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: scale(1.05);
+}
+.juegos {
+    padding: 80px 20px;
+    display: none;
+}
+
+.juegos h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.juegos-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.juego-card {
+    background-color: #1f2937;
+    width: 250px;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #374151;
+    transition: 0.3s;
+}
+
+.juego-card:hover {
+    transform: translateY(-8px);
+}
+
+.juego-card h3 {
+    font-size: 22px;
+}
+
+.juego-card button {
+    background-color: #38bdf8;
+    color: #111827;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.juego-card button:hover {
+    transform: scale(1.05);
+}
+/* =========================
+   TRES EN RAYA
+========================= */
+
+.zona-juego {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.tablero {
+    width: 330px;
+    height: 330px;
+    margin: 30px auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    gap: 8px;
+}
+
+.tablero button {
+    font-size: 50px;
+    font-weight: bold;
+
+    background-color: #1f2937;
+    color: white;
+
+    border: 2px solid #374151;
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+.tablero button:hover {
+    background-color: #374151;
+}
+
+#turno {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#resultado {
+    font-size: 25px;
+    font-weight: bold;
+    min-height: 35px;
+}
+/* =========================
+   SNAKE
+========================= */
+
+#canvasSnake {
+    display: block;
+    margin: 25px auto;
+
+    background-color: #000000;
+
+    border: 3px solid #374151;
+
+    border-radius: 10px;
+}
+
+#puntuacionSnake {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#resultadoSnake {
+    font-size: 24px;
+    font-weight: bold;
+
+    min-height: 35px;
+}
+/* =========================
+   PIEDRA PAPEL O TIJERA
+========================= */
+
+.ppt-botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.ppt-botones button {
+    padding: 15px 25px;
+
+    font-size: 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    background-color: #1f2937;
+    color: white;
+}
+
+.ppt-botones button:hover {
+    background-color: #374151;
+}
+
+#resultadoPPT {
+    font-size: 28px;
+    min-height: 40px;
+}
+
+#eleccionJugador,
+#eleccionComputadora {
+    font-size: 20px;
+}

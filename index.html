@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi Página Web</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+  <body>
+
+    <header>
+        <h1>Mi Página Web</h1>
+
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Sobre mí</a>
+            <a href="#">Servicios</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+   <main class="hero">
+
+    <h2>Bienvenido a mi página brayan guey</h2>
+
+    <p>
+        Estoy aprendiendo a crear páginas web
+        desde cero utilizando HTML y CSS.
+    </p>
+
+    <button id="btnComenzar">Comenzar</button>
+
+</main>
+<section id="juegos" class="juegos">
+
+    <h2>🎮 Zona de Juegos</h2>
+
+    <p>Elige uno de los tres juegos:</p>
+
+    <div class="juegos-container">
+
+        <div class="juego-card">
+            <h3>❌ Tres en Raya</h3>
+            <p>Juega contra otra persona.</p>
+            <button onclick="abrirJuego('tresEnRaya')">
+                Jugar
+            </button>
+        </div>
+
+        <div class="juego-card">
+            <h3>🐍 Snake</h3>
+            <p>Controla la serpiente y consigue puntos.</p>
+            <button onclick="abrirJuego('snake')">
+                Jugar
+            </button>
+        </div>
+
+        <div class="juego-card">
+            <h3>✊ Piedra, Papel o Tijera</h3>
+            <p>Juega contra la computadora.</p>
+            <button onclick="abrirJuego('ppt')">
+                Jugar
+            </button>
+        </div>
+
+    </div>
+
+
+    <!-- 🎮 TRES EN RAYA -->
+
+    <div id="tresEnRaya" class="zona-juego" style="display: none;">
+
+        <h2>❌⭕ Tres en Raya</h2>
+
+        <p id="turno">Turno: ❌</p>
+
+        <div class="tablero">
+
+            <button onclick="jugarCasilla(0)"></button>
+            <button onclick="jugarCasilla(1)"></button>
+            <button onclick="jugarCasilla(2)"></button>
+
+            <button onclick="jugarCasilla(3)"></button>
+            <button onclick="jugarCasilla(4)"></button>
+            <button onclick="jugarCasilla(5)"></button>
+
+            <button onclick="jugarCasilla(6)"></button>
+            <button onclick="jugarCasilla(7)"></button>
+            <button onclick="jugarCasilla(8)"></button>
+
+        </div>
+
+        <p id="resultado"></p>
+
+        <button onclick="reiniciarTresEnRaya()">
+            🔄 Reiniciar
+        </button>
+<button onclick="volverAJuegos()">
+    🔙 Volver a juegos
+</button>
+
+    </div>
+    <!-- 🐍 SNAKE -->
+
+    <div id="snake" class="zona-juego" style="display: none;">
+
+        <h2>🐍 Snake</h2>
+
+        <p>
+            Puntuación:
+            <span id="puntuacionSnake">0</span>
+        </p>
+
+        <canvas
+            id="canvasSnake"
+            width="400"
+            height="400">
+        </canvas>
+
+        <p id="resultadoSnake"></p>
+
+        <button onclick="iniciarSnake()">
+            ▶️ Iniciar / Reiniciar
+        </button>
+    <button onclick="volverAJuegos()">
+    🔙 Volver a juegos
+</button>
+
+    </div>
+    <!-- ✊ PIEDRA, PAPEL O TIJERA -->
+
+<div id="ppt" class="zona-juego" style="display: none;">
+
+    <h2>✊ Piedra, Papel o Tijera</h2>
+
+    <p>Elige una opción:</p>
+
+    <div class="ppt-botones">
+
+        <button onclick="jugarPPT('piedra')">
+            ✊ Piedra
+        </button>
+
+        <button onclick="jugarPPT('papel')">
+            📄 Papel
+        </button>
+
+        <button onclick="jugarPPT('tijera')">
+            ✂️ Tijera
+        </button>
+
+    </div>
+
+    <p id="eleccionJugador"></p>
+
+    <p id="eleccionComputadora"></p>
+
+    <h3 id="resultadoPPT"></h3>
+
+    <p>
+        🧑 Tú:
+        <span id="puntosJugador">0</span>
+    </p>
+
+    <p>
+        🤖 Computadora:
+        <span id="puntosComputadora">0</span>
+    </p>
+
+    <button onclick="reiniciarPPT()">
+        🔄 Reiniciar partida
+    </button>
+<button onclick="volverAJuegos()">
+    🔙 Volver a juegos
+</button>
+
+</div>
+</section>
+</body>
+<script src="js/script.js"></script>
+</body>
+</html>
